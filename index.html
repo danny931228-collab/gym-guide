@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>健身房全器材使用指南 | E01–E12 動作與安全指引</title>
+  <meta name="description" content="完整健身房固定式器材使用介紹（E01–E12）：包含訓練部位、調整說明、核心注意事項、常犯錯誤與教練調整提醒。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brandHome" aria-label="回到全器材總覽">
+        <span class="brand-badge">GYM GUIDE</span>
+        <span class="brand-title">全器材使用指南</span>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="btn-ghost" id="toggleChecklistBtn" aria-expanded="false" aria-controls="checklistDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 11l3 3L22 4"></path>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+          </svg>
+          <span>今日課表</span>
+          <span class="count-pill" id="checklistCount">0</span>
+        </button>
+        <button type="button" class="btn-icon" id="themeToggle" aria-label="切換深淺色主題" title="切換深淺色主題">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">E01 – E12 固定式器材圖鑑</div>
+          <h1>正確設定器材與發力，<br />練得安全又有感。</h1>
+          <p class="hero-desc">
+            點擊任一器材卡片即可查看調整步驟、呼吸節奏、常見錯誤與教練調整提醒。支援依肌群篩選或直接搜尋器材編號與部位。
+          </p>
+          <div class="universal-rules" role="note" aria-label="全器材共通原則">
+            <div class="rule-item">
+              <span class="rule-dot"></span>
+              <span><strong>核心與體線穩定</strong>：全程保持軀幹穩定，避免借力甩動</span>
+            </div>
+            <div class="rule-item">
+              <span class="rule-dot"></span>
+              <span><strong>關節不鎖死</strong>：推蹬或伸展至頂點時保留微彎緩衝</span>
+            </div>
+            <div class="rule-item">
+              <span class="rule-dot"></span>
+              <span><strong>從輕重量開始</strong>：先找目標肌群發力感再逐步加重</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="body-map-card" aria-label="互動式肌群快選">
+          <div class="body-map-header">
+            <div>
+              <h2 class="body-map-title">依肌群快速篩選</h2>
+              <p class="body-map-sub">點擊圖示部位或下方分類標籤</p>
+            </div>
+            <button type="button" class="btn-reset-map" id="resetFiltersBtn">顯示全部</button>
+          </div>
+          <div class="body-map-figures">
+            <!-- Front Body SVG -->
+            <div class="figure-wrap">
+              <span class="figure-label">正面肌群</span>
+              <svg class="body-svg" viewBox="0 0 140 240" role="img" aria-label="正面肌群圖">
+                <!-- Silhouette Base -->
+                <circle cx="70" cy="24" r="13" class="body-base" />
+                <path d="M56 40 L84 40 L94 46 L108 62 L114 114 L103 116 L96 72 L92 126 L88 182 L84 226 L73 226 L71 148 L69 148 L67 226 L56 226 L52 182 L48 126 L44 72 L37 116 L26 114 L32 62 L46 46 Z" class="body-base" />
+                <!-- Shoulders (E02) -->
+                <g class="muscle-zone" data-filter="shoulder" tabindex="0" role="button" aria-label="篩選肩膀部位">
+                  <ellipse cx="44" cy="54" rx="8" ry="10" />
+                  <ellipse cx="96" cy="54" rx="8" ry="10" />
+                </g>
+                <!-- Chest (E08) -->
+                <g class="muscle-zone" data-filter="chest" tabindex="0" role="button" aria-label="篩選胸部部位">
+                  <path d="M51 50 Q70 54 68 72 Q54 74 49 62 Z" />
+                  <path d="M89 50 Q70 54 72 72 Q86 74 91 62 Z" />
+                </g>
+                <!-- Biceps (E11) -->
+                <g class="muscle-zone" data-filter="biceps" tabindex="0" role="button" aria-label="篩選二頭肌部位">
+                  <ellipse cx="37" cy="80" rx="5.5" ry="13" transform="rotate(8 37 80)" />
+                  <ellipse cx="103" cy="80" rx="5.5" ry="13" transform="rotate(-8 103 80)" />
+                </g>
+                <!-- Abs (E01) -->
+                <g class="muscle-zone" data-filter="abs" tabindex="0" role="button" aria-label="篩選腹部部位">
+                  <rect x="57" y="75" width="26" height="44" rx="8" />
+                </g>
+                <!-- Quads (E05, E10) -->
+                <g class="muscle-zone" data-filter="quads" tabindex="0" role="button" aria-label="篩選大腿前側部位">
+                  <path d="M50 130 Q58 128 66 135 L65 178 Q57 182 51 174 Z" />
+                  <path d="M90 130 Q82 128 74 135 L75 178 Q83 182 89 174 Z" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Back Body SVG -->
+            <div class="figure-wrap">
+              <span class="figure-label">背面肌群</span>
+              <svg class="body-svg" viewBox="0 0 140 240" role="img" aria-label="背面肌群圖">
+                <!-- Silhouette Base -->
+                <circle cx="70" cy="24" r="13" class="body-base" />
+                <path d="M56 40 L84 40 L94 46 L108 62 L114 114 L103 116 L96 72 L92 126 L88 182 L84 226 L73 226 L71 148 L69 148 L67 226 L56 226 L52 182 L48 126 L44 72 L37 116 L26 114 L32 62 L46 46 Z" class="body-base" />
+                <!-- Back / Lats (E06, E12) -->
+                <g class="muscle-zone" data-filter="back" tabindex="0" role="button" aria-label="篩選背部部位">
+                  <path d="M48 52 L92 52 L84 102 Q70 108 56 102 Z" />
+                </g>
+                <!-- Triceps (E07) -->
+                <g class="muscle-zone" data-filter="triceps" tabindex="0" role="button" aria-label="篩選手臂後側三頭肌部位">
+                  <ellipse cx="37" cy="80" rx="5.5" ry="13" transform="rotate(8 37 80)" />
+                  <ellipse cx="103" cy="80" rx="5.5" ry="13" transform="rotate(-8 103 80)" />
+                </g>
+                <!-- Glutes (E04) -->
+                <g class="muscle-zone" data-filter="glutes" tabindex="0" role="button" aria-label="篩選臀部部位">
+                  <ellipse cx="60" cy="122" rx="10.5" ry="12" />
+                  <ellipse cx="80" cy="122" rx="10.5" ry="12" />
+                </g>
+                <!-- Hamstrings (E03, E09) -->
+                <g class="muscle-zone" data-filter="hamstrings" tabindex="0" role="button" aria-label="篩選大腿後側部位">
+                  <path d="M51 138 Q60 136 67 142 L65 178 Q57 180 51 174 Z" />
+                  <path d="M89 138 Q80 136 73 142 L75 178 Q83 180 89 174 Z" />
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="active-muscle-status" id="activeMuscleStatus">目前顯示：全部 12 台器材</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="controls-bar" aria-label="搜尋與分類篩選">
+      <div class="container controls-inner">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="搜尋編號（如 E08）、器材名稱或訓練部位..."
+            autocomplete="off"
+            aria-label="搜尋器材"
+          />
+          <button type="button" class="clear-search" id="clearSearchBtn" hidden aria-label="清除搜尋">✕</button>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="依大肌群分類">
+          <button type="button" class="filter-chip active" data-category="all">全部 <span class="chip-num">12</span></button>
+          <button type="button" class="filter-chip" data-category="upper-push">胸・肩 <span class="chip-num">2</span></button>
+          <button type="button" class="filter-chip" data-category="back">背部 <span class="chip-num">2</span></button>
+          <button type="button" class="filter-chip" data-category="arms">手臂 <span class="chip-num">2</span></button>
+          <button type="button" class="filter-chip" data-category="core">腹部核心 <span class="chip-num">1</span></button>
+          <button type="button" class="filter-chip" data-category="lower">臀・腿部 <span class="chip-num">5</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="equipment-section">
+      <div class="container">
+        <div class="section-meta">
+          <span id="resultSummary">顯示 12 / 12 台器材</span>
+          <div class="quick-legend">
+            <span class="legend-badge caution">操作難度較高 / 需特別留意姿勢</span>
+          </div>
+        </div>
+
+        <div class="equipment-grid" id="equipmentGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon">🔍</div>
+          <h3>找不到符合條件的器材</h3>
+          <p>請試試其他關鍵字（例如：<code>E06</code>、<code>背闊肌</code>、<code>大腿</code>）或重設篩選條件。</p>
+          <button type="button" class="btn-primary" id="emptyResetBtn">重設篩選條件</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>健身房全器材使用指南（E01–E12）｜練習過程中若目標肌群沒有明顯出力感或關節不適，請隨時找教練調整。</p>
+    </div>
+  </footer>
+
+  <!-- Equipment Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" id="modalPanel">
+      <div class="modal-topbar">
+        <div class="modal-id-group">
+          <span class="modal-code" id="modalCode">E01</span>
+          <span class="modal-category-pill" id="modalCategory">腹部核心</span>
+          <span class="caution-tag" id="modalCaution" hidden>需留意操作</span>
+        </div>
+        <div class="modal-topbar-actions">
+          <button type="button" class="btn-bookmark" id="modalBookmarkBtn" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span id="modalBookmarkText">加入今日課表</span>
+          </button>
+          <button type="button" class="btn-close-modal" id="closeModalBtn" aria-label="關閉視窗">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-hero-row">
+          <div>
+            <h2 class="modal-title" id="modalTitle">捲腹機</h2>
+            <p class="modal-muscles" id="modalMuscles">訓練部位：腹部、腹直肌、腹斜肌</p>
+          </div>
+          <div class="modal-mini-map" id="modalMiniMap" aria-hidden="true"></div>
+        </div>
+
+        <div class="detail-tabs" role="tablist" aria-label="器材詳情頁籤">
+          <button type="button" class="detail-tab active" data-tab="all">完整檢視</button>
+          <button type="button" class="detail-tab" data-tab="steps">操作說明</button>
+          <button type="button" class="detail-tab" data-tab="notes">注意事項</button>
+          <button type="button" class="detail-tab" data-tab="mistakes">常犯的錯</button>
+        </div>
+
+        <div class="detail-sections" id="detailSections">
+          <article class="detail-block" data-section="steps">
+            <h3 class="block-heading">
+              <span class="block-icon step-icon">1</span>
+              動作與調整說明
+            </h3>
+            <ol class="steps-list" id="modalSteps"></ol>
+          </article>
+
+          <div class="two-col-blocks">
+            <article class="detail-block" data-section="notes">
+              <h3 class="block-heading">
+                <span class="block-icon note-icon">✓</span>
+                注意事項
+              </h3>
+              <ul class="notes-list" id="modalNotes"></ul>
+            </article>
+
+            <article class="detail-block" data-section="mistakes">
+              <h3 class="block-heading">
+                <span class="block-icon mistake-icon">!</span>
+                常犯的錯
+              </h3>
+              <ul class="mistakes-list" id="modalMistakes"></ul>
+            </article>
+          </div>
+
+          <aside class="coach-callout" id="modalCoachBox">
+            <div class="coach-badge">教練提醒</div>
+            <p class="coach-text" id="modalCoachNote"></p>
+          </aside>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-nav" id="prevMachineBtn">← 上一台</button>
+        <span class="modal-progress" id="modalProgress">1 / 12</span>
+        <button type="button" class="btn-nav" id="nextMachineBtn">下一台 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Today's Workout Checklist Drawer -->
+  <aside class="checklist-drawer" id="checklistDrawer" aria-label="今日訓練課表" hidden>
+    <div class="drawer-header">
+      <div>
+        <h3>今日訓練課表</h3>
+        <p class="drawer-sub">勾選已完成器材，記錄訓練進度</p>
+      </div>
+      <button type="button" class="btn-close-modal" id="closeDrawerBtn" aria-label="關閉課表">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <button type="button" class="btn-ghost-sm" id="clearDoneBtn">清除已完成勾選</button>
+      <button type="button" class="btn-ghost-sm danger" id="clearAllChecklistBtn">清空課表</button>
+    </div>
+  </aside>
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
